@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لحمة &amp; كو — جزارة بلدي أونلاين وتوصيل مبرد</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  <!-- 1. Top Announcement Bar -->
+  <div class="announcement-bar">
+    اطلب قبل الساعة ٣ عصرًا للتوصيل المبرد في اليوم التالي قبل ١ ظهرًا*
+  </div>
+
+  <!-- 2. Sticky 2-Row Header -->
+  <header class="site-header">
+    <div class="header-top">
+      <div class="container header-top-inner">
+        <div class="header-actions-start">
+          <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="فتح القائمة">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <line x1="3" y1="8" x2="21" y2="8"></line>
+              <line x1="3" y1="16" x2="21" y2="16"></line>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="open-search-btn" aria-label="بحث">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="11" cy="11" r="7.5"></circle>
+              <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+            </svg>
+          </button>
+        </div>
+
+        <a href="#" class="brand-wordmark" aria-label="لحمة وكو الرئيسية">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="28" height="28" stroke="#1C2B45" stroke-width="1.5"></rect>
+            <rect x="5" y="5" width="22" height="22" stroke="#945D5E" stroke-width="1"></rect>
+            <path d="M11 21V11M11 21H17M21 11V21" stroke="#1C2B45" stroke-width="1.6"></path>
+          </svg>
+          <span class="brand-title">لحمة <span class="brand-amp">&amp;</span> كو</span>
+        </a>
+
+        <div class="header-actions-end">
+          <button type="button" class="icon-btn" aria-label="حسابي" onclick="alert('تسجيل الدخول متاح عند ربط المتجر الفعلي')">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="8" r="4"></circle>
+              <path d="M4.5 20a7.5 7.5 0 0 1 15 0"></path>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="open-cart-btn" aria-label="سلة التسوق">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M6 8h12l1 12H5L6 8z"></path>
+              <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+            </svg>
+            <span class="cart-badge" id="cart-count">1</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Primary Single-Row Navigation -->
+    <nav class="header-nav" aria-label="التنقل الرئيسي">
+      <div class="container">
+        <ul class="nav-list">
+          <li class="nav-item"><a class="nav-link" href="#feasts-section">بوكسات العزومات</a></li>
+          <li class="nav-item has-dropdown">
+            <a class="nav-link" href="#recommended-section">
+              اللحوم الطازجة
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+            <div class="mega-dropdown">
+              <div class="container mega-dropdown-inner">
+                <a class="mega-link" href="#recommended-section">لحم بقري بلدي</a>
+                <a class="mega-link" href="#recommended-section">ستيك معتّق</a>
+                <a class="mega-link" href="#feasts-section">ريش وموزة ضاني</a>
+                <a class="mega-link" href="#recommended-section">بتلو وعجالي</a>
+                <a class="mega-link" href="#recommended-section">مفروم طازج</a>
+                <a class="mega-link" href="#feasts-section">سجق بلدي</a>
+                <a class="mega-link" href="#recommended-section">كبدة وكلاوي</a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#feasts-section">الدواجن والطيور</a></li>
+          <li class="nav-item"><a class="nav-link" href="#feasts-section">تجهيزات الشيف</a></li>
+          <li class="nav-item has-dropdown">
+            <a class="nav-link" href="#recipes-section">
+              تتبيلات ومنتجات مساعدة
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+            <div class="mega-dropdown">
+              <div class="container mega-dropdown-inner">
+                <a class="mega-link" href="#recipes-section">تتبيلات شواء</a>
+                <a class="mega-link" href="#recipes-section">سمن بلدي</a>
+                <a class="mega-link" href="#recipes-section">صوصات ومرق</a>
+                <a class="mega-link" href="#recipes-section">بهارات جزارة</a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#recommended-section">تسوق الكل</a></li>
+          <li class="nav-item"><a class="nav-link" href="#feasts-section">بطاقات الهدايا</a></li>
+          <li class="nav-item"><a class="nav-link" href="#recipes-section">وصفات الطهي</a></li>
+          <li class="nav-item"><a class="nav-link" href="#footer-section">تواصل معنا</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer">
+      <a href="#feasts-section">بوكسات العزومات</a>
+      <a href="#recommended-section">اللحوم الطازجة</a>
+      <a href="#feasts-section">الدواجن والطيور</a>
+      <a href="#why-section">لماذا لحمة &amp; كو؟</a>
+      <a href="#recipes-section">وصفات الطهي</a>
+      <a href="#footer-section">تواصل معنا</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. Compact Centered Hero Section -->
+    <section class="hero-section">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 class="hero-title">أجود جزارة بلدي أونلاين تصلك طازجة لباب البيت</h1>
+        <p class="hero-subtitle">
+          نختار أفضل سلالات البقر والضأن البلدي من مزارعنا المعتمدة، مقطعة حسب طلبك ومعبأة بتبريد يحفظ الطراوة والنكهة.
+        </p>
+        <a href="#feasts-section" class="btn-primary">تسوق الكل</a>
+      </div>
+    </section>
+
+    <!-- 4. Rating Summary & 3-Column USP Strip -->
+    <section class="usp-section">
+      <div class="container">
+        <div class="rating-strip">
+          <div class="stars-row" aria-label="تقييم ٤.٨ من ٥">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <span>٤.٨ بناءً على ٣,٤٢٠ تقييم موثق</span>
+        </div>
+
+        <div class="usp-grid">
+          <div class="usp-item">
+            <svg class="usp-icon" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="10" y="14" width="44" height="40"></rect>
+              <line x1="10" y1="24" x2="54" y2="24"></line>
+              <line x1="20" y1="8" x2="20" y2="18"></line>
+              <line x1="44" y1="8" x2="44" y2="18"></line>
+              <text x="32" y="42" text-anchor="middle" fill="currentColor" stroke="none" font-family="Cairo, sans-serif" font-size="11" font-weight="700">غدًا ١ ظ</text>
+            </svg>
+            <p class="usp-text">توصيل مبرد في اليوم التالي* بسعر ثابت ٤٥ ج.م (حسب التغطية)، والحد الأدنى للطلب ٥٠٠ ج.م.</p>
+          </div>
+
+          <div class="usp-item">
+            <svg class="usp-icon" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="12" y="18" width="40" height="32"></rect>
+              <line x1="12" y1="26" x2="52" y2="26"></line>
+              <path d="M32 31v14M26 34.5l12 7M38 34.5l-12 7"></path>
+            </svg>
+            <p class="usp-text">تصلك اللحوم الطازجة في عبوات عازلة مخصصة تحفظ البرودة التامة حتى ٢٤ ساعة.</p>
+          </div>
+
+          <div class="usp-item">
+            <svg class="usp-icon" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="8" y="20" width="32" height="22"></rect>
+              <path d="M40 26h10l6 8v8H40V26z"></path>
+              <circle cx="18" cy="46" r="4"></circle>
+              <circle cx="48" cy="46" r="4"></circle>
+            </svg>
+            <p class="usp-text">جميع قطعياتنا طازجة ١٠٠٪ ويمكن تجميدها مباشرة إذا لم ترغب في طهيها فورًا.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Product Grid 1: Feasts -->
+    <section class="catalog-section" id="feasts-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">مختارات العزومات</h2>
+          <a href="#recommended-section" class="view-all-link">عرض الكل</a>
+        </div>
+        <div class="product-grid" id="feasts-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. Editorial Split Section: Why Lahma & Co -->
+    <section class="editorial-section" id="why-section">
+      <div class="container">
+        <div class="editorial-grid">
+          <div class="editorial-img-wrap">
+            <img src="./assets/editorial-box.jpg" alt="تجهيز وتغليف بوكسات لحمة وكو الطازجة" loading="lazy">
+          </div>
+          <div class="editorial-copy">
+            <h2 class="editorial-title">لماذا لحمة &amp; كو؟</h2>
+            <p>
+              لأننا نؤمن أن جودة الطبق تبدأ من جودة القطعية. في لحمة &amp; كو نعمل مباشرة مع مزارع تربية بلدي موثوقة وتحت إشراف بيطري كامل وذبح حلال يومي.
+            </p>
+            <p>
+              كل طلب يُقطّع خصيصًا على يد جزارين محترفين فور تأكيده، ثم يُغلّف بتفريغ الهواء (فاكيوم) للحفاظ على العصارة والطراوة دون أي مواد حافظة.
+            </p>
+            <p>
+              هدفنا بسيط: لحم بلدي حقيقي بمذاق واضح، وزن دقيق، وتجربة شراء مريحة تصلك مبردة حتى باب مطبخك.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Product Grid 2: Butcher's Recommendations -->
+    <section class="catalog-section" id="recommended-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">توصيات الجزار</h2>
+          <a href="#feasts-section" class="view-all-link">عرض الكل</a>
+        </div>
+        <div class="product-grid" id="recommended-grid"></div>
+      </div>
+    </section>
+
+    <!-- 8. Reviews Carousel Band -->
+    <section class="reviews-section" aria-label="تقييمات العملاء">
+      <div class="container">
+        <div class="reviews-layout">
+          <div class="reviews-summary-box">
+            <div class="reviews-grade">ممتاز</div>
+            <div class="reviews-stars-white" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div class="reviews-meta">متوسط ٤.٨ · ٣,٤٢٠ تقييم</div>
+          </div>
+
+          <div class="reviews-carousel-wrap">
+            <div class="reviews-track" id="reviews-track"></div>
+            <div class="reviews-controls">
+              <div class="carousel-arrows">
+                <button type="button" class="carousel-btn" id="reviews-prev" aria-label="التقييم السابق">›</button>
+                <button type="button" class="carousel-btn" id="reviews-next" aria-label="التقييم التالي">‹</button>
+              </div>
+              <button type="button" class="pause-btn" id="reviews-pause">❚❚ إيقاف مؤقت</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Recipes / Inspiration Section -->
+    <section class="recipes-section" id="recipes-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">هل تبحث عن إلهام للطهي؟</h2>
+        </div>
+        <div class="recipes-grid" id="recipes-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Minimal 2-Band Footer -->
+  <footer id="footer-section">
+    <div class="newsletter-band">
+      <div class="container newsletter-grid">
+        <div>
+          <h2 class="newsletter-title">انضم إلى قائمتنا البريدية</h2>
+          <p class="newsletter-subtitle">احصل على عروض حصرية وأولوية الوصول لأجود القطعيات الأسبوعية.</p>
+        </div>
+        <div>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" id="newsletter-email" class="newsletter-input" placeholder="أدخل بريدك الإلكتروني" required>
+            <button type="submit" class="newsletter-submit" aria-label="اشترك">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+              </svg>
+            </button>
+          </form>
+          <div class="newsletter-status" id="newsletter-status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-utilities">
+      <div class="container footer-utilities-inner">
+        <div>© 2026 لحمة &amp; كو — جزارة بلدي حلال</div>
+
+        <div class="policies-wrap">
+          <button type="button" class="policies-trigger" id="policies-trigger">الشروط والسياسات</button>
+          <div class="policies-popover" id="policies-popover">
+            <a href="#footer-section">سياسة الخصوصية</a>
+            <a href="#footer-section">شروط الخدمة</a>
+            <a href="#footer-section">سياسة التوصيل والاستبدال</a>
+          </div>
+        </div>
+
+        <div class="social-links" aria-label="روابط التواصل الاجتماعي">
+          <a href="#footer-section" aria-label="فيسبوك">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+          </a>
+          <a href="#footer-section" aria-label="إنستغرام">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg>
+          </a>
+          <a href="#footer-section" aria-label="يوتيوب">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.58 7.19a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.82.42A2.5 2.5 0 0 0 2.42 7.19C2 8.77 2 12 2 12s0 3.23.42 4.81a2.5 2.5 0 0 0 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.82-.42a2.5 2.5 0 0 0 1.76-1.77C22 15.23 22 12 22 12s0-3.23-.42-4.81zM10 15V9l5.2 3-5.2 3z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search Modal -->
+  <div class="modal-backdrop" id="search-modal" role="dialog" aria-modal="true" aria-label="البحث في المتجر">
+    <div class="modal-box">
+      <button type="button" class="modal-close" aria-label="إغلاق">×</button>
+      <h2 class="section-title">ابحث عن القطعية المناسبة</h2>
+      <input type="search" id="search-input" class="search-input-box" placeholder="ابحث باسم القطعية مثل: ريب آي، فلتو، ضاني...">
+      <div class="search-results-grid" id="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop" id="quickview-modal" role="dialog" aria-modal="true" aria-label="تفاصيل القطعية">
+    <div class="modal-box">
+      <button type="button" class="modal-close" aria-label="إغلاق">×</button>
+      <div class="quickview-grid">
+        <div class="product-img-wrap">
+          <img id="qv-image" src="" alt="">
+        </div>
+        <div>
+          <h2 id="qv-title" class="section-title" style="font-size:1.35rem;"></h2>
+          <p id="qv-price" style="font-family:var(--font-ui);font-size:1.1rem;font-weight:700;color:var(--rose);margin:6px 0 12px;"></p>
+          <p id="qv-desc" style="margin:0 0 16px;font-size:1rem;color:var(--navy-muted);"></p>
+
+          <div class="option-group">
+            <span class="option-label">اختر الوزن:</span>
+            <div class="option-pills" id="qv-weights"></div>
+          </div>
+
+          <div class="option-group">
+            <span class="option-label">طريقة التقطيع:</span>
+            <div class="option-pills" id="qv-cuts"></div>
+          </div>
+
+          <button type="button" id="qv-add-btn" class="btn-primary" style="width:100%;margin-top:8px;">أضف إلى السلة</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Recipe Modal -->
+  <div class="modal-backdrop" id="recipe-modal" role="dialog" aria-modal="true" aria-label="تفاصيل الوصفة">
+    <div class="modal-box">
+      <button type="button" class="modal-close" aria-label="إغلاق">×</button>
+      <div class="recipe-img-wrap" style="margin-bottom:18px;">
+        <img id="recipe-modal-img" src="" alt="">
+      </div>
+      <div id="recipe-modal-time" style="font-family:var(--font-ui);font-size:0.85rem;color:var(--rose);margin-bottom:6px;"></div>
+      <h2 id="recipe-modal-title" class="section-title" style="font-size:1.35rem;margin-bottom:12px;"></h2>
+      <p id="recipe-modal-summary" style="margin:0;font-size:1.08rem;line-height:1.8;"></p>
+    </div>
+  </div>
+
+  <!-- Cart Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="cart-drawer-backdrop" role="dialog" aria-modal="true" aria-label="سلة التسوق">
+    <div class="cart-drawer">
+      <div class="drawer-header">
+        <h2 class="section-title" style="font-size:1.25rem;">سلة التسوق</h2>
+        <button type="button" id="close-cart-btn" style="font-size:1.5rem;" aria-label="إغلاق السلة">×</button>
+      </div>
+      <div class="drawer-items" id="cart-items"></div>
+      <div class="drawer-footer">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+          <span style="font-family:var(--font-ui);font-weight:600;">الإجمالي الفرعي</span>
+          <span id="cart-subtotal" style="font-family:var(--font-ui);font-weight:700;font-size:1.05rem;"></span>
+        </div>
+        <button type="button" class="btn-primary" style="width:100%;" onclick="alert('تم تجهيز طلبك التجريبي بنجاح!')">إتمام الطلب المبرد</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
